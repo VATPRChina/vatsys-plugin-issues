@@ -3674,13 +3674,13 @@ CSU2	CHISASIBI	Canada
 CSU3	ST-HYACINTHE	Canada
 CSU5	WEYMONTACHIE	Canada
 CSW4	BRACEBRIDGE/BRACEBRIDGE (STONE WALL FARM)	Canada
-CSW5	MONTRÉAL (BELL)	Canada
+CSW5	MONTRï¿½AL (BELL)	Canada
 CSX5	ST-MATHIAS/GRANT	Canada
 CSX7	SEXSMITH/EXETER	Canada
 CSY3	SOREL	Canada
 CSZ3	MONT-TREMBLANT/ST-JOVITE	Canada
 CSZ4	ST FREDERIC	Canada
-CSZ6	ST-JÉRÔME (HEDRO-QUÉBEC)	Canada
+CSZ6	ST-Jï¿½Rï¿½ME (HEDRO-QUï¿½BEC)	Canada
 CT21	SUNNYVALE FLD	United States
 CT29	SOMERS/VALLEY FARM	United States
 CT52	NEWTOWN/FLYING RIDGE AIRSTRIP	United States
@@ -3692,7 +3692,7 @@ CTF3	CAUSAPSCAL	Canada
 CTF4	DUNDALK	Canada
 CTF5	PIERCELAND/TURCHYN	Canada
 CTF6	LETHBRIDGE/LETHBRIDGE (TAYLOR FIELD)	Canada
-CTG2	MONTRÉAL/ST-HUBERT HELI-INTER	Canada
+CTG2	MONTRï¿½AL/ST-HUBERT HELI-INTER	Canada
 CTG3	DU ROCHER-PERCE/DU ROCHER-PERCE (PABOK)	Canada
 CTH3	LES BERGERONNES	Canada
 CTH7	RIVIERE AUX SAUMONS	Canada
@@ -4872,10 +4872,10 @@ EEEE	HALDI	Estonia
 EEEI	AMARI	Estonia
 EEHA	HUMALA	Estonia
 EEHH	SELGASE	Estonia
-EEHK	VANAMÕISA	Estonia
+EEHK	VANAMï¿½ISA	Estonia
 EEHL	MAARITSA	Estonia
 EEHM	KONUVERE	Estonia
-EEHV	HAVEN KAKUMÄE	Estonia
+EEHV	HAVEN KAKUMï¿½E	Estonia
 EEJI	JOHVI	Estonia
 EEKA	KARDLA	Estonia
 EEKE	KURESSAARE	Estonia
@@ -4885,7 +4885,7 @@ EEKU	KIHNU	Estonia
 EELI	LIU	Estonia
 EELM	LENNUNDUSMUUSEUM	Estonia
 EELU	LYCKHOLM	Estonia
-EEMA	MÄHA	Estonia
+EEMA	Mï¿½HA	Estonia
 EEMU	MUHU	Estonia
 EENA	NARVA	Estonia
 EEPS	TALLINN/PALJASSAARE	Estonia
@@ -4910,7 +4910,7 @@ EFAA	AAVAHELUKKA	Finland
 EFAH	AHMOSUO	Finland
 EFAL	ALAVUS	Finland
 EFEJ	JORVIN SAIRAALA	Finland
-EFEK	KILPISJÄRVI	Finland
+EFEK	KILPISJï¿½RVI	Finland
 EFET	ENONTEKIO	Finland
 EFEU	EURA	Finland
 EFFH	KELLONIEMI	Finland
@@ -4923,7 +4923,7 @@ EFHM	HAMEENKYRO	Finland
 EFHN	HANKO	Finland
 EFHO	OULUN YLIOPISTOLLINEN SAIRAALA	Finland
 EFHP	HAAPAVESI	Finland
-EFHS	SEINÄJOEN KESKUSSAIRAALA	Finland
+EFHS	SEINï¿½JOEN KESKUSSAIRAALA	Finland
 EFHV	HYVINKAA	Finland
 EFHY	HELSINGIN YLIOPISTOLLINEN KESKUSSAIRAALA/MEILAHTI	Finland
 EFII	IISALMI	Finland
@@ -4967,7 +4967,7 @@ EFPE	PEIJAKSEN SAIRAALA	Finland
 EFPI	PIIKAJARVI	Finland
 EFPJ	KUOPION YLIOPISTOLLINEN SAIRAALA	Finland
 EFPK	PIEKSAMAKI	Finland
-EFPL	PÄIJÄT-HÄMEEN KESKUSSAIRAALA	Finland
+EFPL	Pï¿½IJï¿½T-Hï¿½MEEN KESKUSSAIRAALA	Finland
 EFPN	PUNKAHARJU	Finland
 EFPO	PORI	Finland
 EFPR	PYHTAA/REDSTONE AERO	Finland
@@ -5367,20 +5367,20 @@ EKYT	AALBORG	Denmark
 ELLX	LUXEMBOURG	Luxembourg
 ELNT	NOERTRANGE	Luxembourg
 ENAE	OSTRE AERA	Norway
-ENAH	ÅL/Hallingdal Sjukestugu (Helipad)	Norway
+ENAH	ï¿½L/Hallingdal Sjukestugu (Helipad)	Norway
 ENAL	ALESUND/VIGRA	Norway
 ENAN	ANDENES/ANDOYA	Norway
-ENAR	ARENDAL/Sørlandet Sykehus (Helipad)	Norway
+ENAR	ARENDAL/Sï¿½rlandet Sykehus (Helipad)	Norway
 ENAS	NY ALESUND/HAMNERABBEN	Norway
 ENAT	ALTA	Norway
-ENAX	ÅLESUND/Ålesund Sykehus (Helipad)	Norway
+ENAX	ï¿½LESUND/ï¿½lesund Sykehus (Helipad)	Norway
 ENBA	BARENTSBURG/Heerodden (Heliport)	Norway
 ENBB	BA VERBRU	Norway
 ENBE	Balder A (Offshore Helipad)	Norway
-ENBG	BERGEN/Grønneviksøren (Heliport)	Norway
+ENBG	BERGEN/Grï¿½nneviksï¿½ren (Heliport)	Norway
 ENBH	Haakonsvern (Heliport)	Norway
 ENBI	BERGEN/Sandviken (Helipad)	Norway
-ENBJ	Bjørnøya	Norway
+ENBJ	Bjï¿½rnï¿½ya	Norway
 ENBL	FORDE/BRINGELAND	Norway
 ENBM	VOSS/BOMOEN	Norway
 ENBN	BRONNOYSUND/BRONNOY	Norway
@@ -5390,7 +5390,7 @@ ENBS	BATSFJORD	Norway
 ENBV	BERLEVAG	Norway
 ENBX	BERGEN/Haukeland Sykehus (Helipad)	Norway
 ENCN	KRISTIANSAND/KJEVIK	Norway
-ENDB	DOMBÅS/Brunshagen (Helipad)	Norway
+ENDB	DOMBï¿½S/Brunshagen (Helipad)	Norway
 ENDH	DRAMMEN/Vestre Viken Sykehus (Helipad)	Norway
 ENDO	DOKKA/THOMLEVOLD	Norway
 ENDP	Draupner (Offshore Helipad)	Norway
@@ -5403,14 +5403,14 @@ ENEN	ENGELOY/ELVIK	Norway
 ENEV	HARSTAD-NARVIK/EVENES	Norway
 ENFA	FROYA/FLATVAL	Norway
 ENFB	Statfjord B (Offshore Helipad)	Norway
-ENFD	FØRDE/Sentralsjukehuset (Helipad)	Norway
+ENFD	Fï¿½RDE/Sentralsjukehuset (Helipad)	Norway
 ENFG	FAGERNES/LEIRIN	Norway
-ENFJ	FEDJE/Høgden (Heliport)	Norway
+ENFJ	FEDJE/Hï¿½gden (Heliport)	Norway
 ENFL	FLORO	Norway
 ENFY	FYRESDAL	Norway
 ENGA	Gullfaks A (Offshore Helipad)	Norway
 ENGC	Gullfaks C (Offshore Helipad)	Norway
-ENGJ	GJØVIK/Innlandet Sykehus (Helipad)	Norway
+ENGJ	GJï¿½VIK/Innlandet Sykehus (Helipad)	Norway
 ENGK	ARENDAL/GULLKNAPP	Norway
 ENGM	OSLO/GARDERMOEN	Norway
 ENGN	FOLLDAL/GRIMSMOEN	Norway
@@ -5432,11 +5432,11 @@ ENJB	JARLSBERG	Norway
 ENJS	Johan Sverdrup (Helipad)	Norway
 ENKA	Kautokeino	Norway
 ENKB	KRISTIANSUND/KVERNBERGET	Norway
-ENKH	KRISTIANSAND/Sørlandet Sykehus (Helipad)	Norway
+ENKH	KRISTIANSAND/Sï¿½rlandet Sykehus (Helipad)	Norway
 ENKJ	KJELLER	Norway
 ENKL	KLANTEN	Norway
 ENKR	KIRKENES/HOYBUKTMOEN	Norway
-ENKS	KRISTIANSUND/Helse Møere og Romsdal Sykehus (Helipad)	Norway
+ENKS	KRISTIANSUND/Helse Mï¿½ere og Romsdal Sykehus (Helipad)	Norway
 ENLA	Ula (Offshore Helipad)	Norway
 ENLB	BISMO/BJORLI	Norway
 ENLE	Ekofisk L (Offshore Helipad)	Norway
@@ -5446,9 +5446,9 @@ ENLI	FARSUND/LISTA	Norway
 ENLK	LEKNES	Norway
 ENLU	LUNDE/NOME	Norway
 ENLV	ELVENES	Norway
-ENLX	LØRENSKOG/Akershus Universitetssykehus (Helipad)	Norway
+ENLX	Lï¿½RENSKOG/Akershus Universitetssykehus (Helipad)	Norway
 ENMH	MEHAMN	Norway
-ENMK	MOSJØEN/Sykehuset Helgeland (Helipad)	Norway
+ENMK	MOSJï¿½EN/Sykehuset Helgeland (Helipad)	Norway
 ENML	MOLDE/ARO	Norway
 ENMO	MERAKER/OIAN	Norway
 ENMS	MOSJOEN/KJAERSTAD	Norway
@@ -5456,7 +5456,7 @@ ENMX	MO I RANA/Helgeland Sykehus (Helipad)	Norway
 ENNA	LAKSELV/BANAK	Norway
 ENND	NARVIK/Djupvik (Helipad)	Norway
 ENNE	Norne A (Offshore Helipad)	Norway
-ENNH	NAMSOS/Helse Nord-Trøndelag Sykehus (Helipad)	Norway
+ENNH	NAMSOS/Helse Nord-Trï¿½ndelag Sykehus (Helipad)	Norway
 ENNM	NAMSOS	Norway
 ENNO	NOTODDEN	Norway
 ENOA	Oseberg A (Offshore Helipad)	Norway
@@ -5473,8 +5473,8 @@ ENQD	Brage A (Offshore Helipad)	Norway
 ENQE	Oseberg East (Offshore Helipad)	Norway
 ENQF	Veslefrikk A (Offshore Helipad)	Norway
 ENQG	Gullfaks B (Offshore Helipad)	Norway
-ENQJ	Gjøa (Offshore Helipad)	Norway
-ENQK	Kvitebjørn (Offshore Helipad)	Norway
+ENQJ	Gjï¿½a (Offshore Helipad)	Norway
+ENQK	Kvitebjï¿½rn (Offshore Helipad)	Norway
 ENQL	Martin Linge B (Offshore Helipad)	Norway
 ENQM	Martin Linge A (Offshore Helipad)	Norway
 ENQO	Oseberg South (Offshore Helipad)	Norway
@@ -5493,7 +5493,7 @@ ENRO	ROROS	Norway
 ENRS	ROST	Norway
 ENRT	TRONDHEIM/Rosten (Heliport)	Norway
 ENRV	Reinsvoll	Norway
-ENRX	HØNEFOSS/Ringerike Sykehus (Helipad)	Norway
+ENRX	Hï¿½NEFOSS/Ringerike Sykehus (Helipad)	Norway
 ENRY	RYGGE	Norway
 ENSB	SVALBARD/LONGYEAR	Norway
 ENSC	SULDAL/Sand (Helipad)	Norway
@@ -5503,13 +5503,13 @@ ENSF	Statfjord A (Offshore Helipad)	Norway
 ENSG	SOGNDAL/HAUKASEN	Norway
 ENSH	SVOLVAER/HELLE	Norway
 ENSI	SKI	Norway
-ENSJ	SANDNESSJØEN/Sykehuset Helgeland (Helipad)	Norway
+ENSJ	SANDNESSJï¿½EN/Sykehuset Helgeland (Helipad)	Norway
 ENSK	STOKMARKNES/SKAGEN	Norway
 ENSL	Sleipner A (Offshore Helipad)	Norway
 ENSM	ELVERUM/Starmoen	Norway
 ENSN	SKIEN/GEITERYGGEN	Norway
 ENSO	STORD/SORSTOKKEN	Norway
-ENSP	SARPSBORG/Østfold Sykehus Kalnes (Helipad)	Norway
+ENSP	SARPSBORG/ï¿½stfold Sykehus Kalnes (Helipad)	Norway
 ENSR	SORKJOSEN	Norway
 ENSS	VARDO/SVARTNES	Norway
 ENST	SANDNESSJOEN/STOKKA	Norway
@@ -5517,19 +5517,19 @@ ENSU	SUNNDAL/VINNU	Norway
 ENSX	STAVANGER/Universitetssykehus (Helipad)	Norway
 ENTC	TROMSO/LANGNES	Norway
 ENTE	SKIEN/Sykehuset Telemark (Helipad)	Norway
-ENTH	TØNSBERG/Sykehuset I Vestfold (Helipad)	Norway
+ENTH	Tï¿½NSBERG/Sykehuset I Vestfold (Helipad)	Norway
 ENTO	SANDEFJORD/TORP	Norway
 ENTR	TRONDHEIM/St. Olavs Universitetssykehus (Helipad)	Norway
 ENTU	TROMS/Universitetssykehus (Helipad)	Norway
 ENTX	Taraldrud / Police Readiness Center (Helipad)	Norway
 ENTY	TYNSET	Norway
-ENUA	Åsgard A (Offshore Helipad)	Norway
-ENUB	Åsgard B (Offshore Helipad)	Norway
-ENUC	Åsgard C (Offshore Helipad)	Norway
+ENUA	ï¿½sgard A (Offshore Helipad)	Norway
+ENUB	ï¿½sgard B (Offshore Helipad)	Norway
+ENUC	ï¿½sgard C (Offshore Helipad)	Norway
 ENUD	Njord A (Offshore Helipad)	Norway
 ENUE	Njord B (Offshore Helipad)	Norway
 ENUG	Goliat FPSO (Offshore Helipad)	Norway
-ENUH	OSLO/Ullevål Universitetssykehus (Helipad)	Norway
+ENUH	OSLO/Ullevï¿½l Universitetssykehus (Helipad)	Norway
 ENUJ	Johan Castberg (Offshore Helipad)	Norway
 ENUK	Kristin (Offshore Helipad)	Norway
 ENUL	ULVEN/VAKSINEN	Norway
@@ -5563,7 +5563,7 @@ ENXO	Runghorne (Offshore Helipad)	Norway
 ENXR	Tambar (Offshore Helipad)	Norway
 ENXW	Grane (Offshore Helipad)	Norway
 ENXZ	Sleipner B (Offshore Helipad)	Norway
-ENYY	LEVANGER/Helse Nord-Trøndelag Sykehus (Helipad)	Norway
+ENYY	LEVANGER/Helse Nord-Trï¿½ndelag Sykehus (Helipad)	Norway
 ENZV	STAVANGER/SOLA	Norway
 EPAR	ARLAMOW	Poland
 EPBA	BIELSKO-BIALA/ALEKSANDROWICE	Poland
@@ -5667,17 +5667,17 @@ EPZR	ZYWIEC/ZAR	Poland
 ESCF	LINKOPING/MALMEN	Sweden
 ESCM	UPPSALA	Sweden
 ESDF	RONNEBY	Sweden
-ESEB	BORÅS/Borås sjukhus	Sweden
-ESED	SUNDSVALL/Länssjukhuset	Sweden
+ESEB	BORï¿½S/Borï¿½s sjukhus	Sweden
+ESED	SUNDSVALL/Lï¿½nssjukhuset	Sweden
 ESEF	FALUN/Falu lasarett	Sweden
-ESEG	GÄLLIVARE/Vassara	Sweden
+ESEG	Gï¿½LLIVARE/Vassara	Sweden
 ESEM	LUND/Universitetssjukhuset	Sweden
-ESEN	TROLLHÄTTAN/NÄL sjukhus	Sweden
+ESEN	TROLLHï¿½TTAN/Nï¿½L sjukhus	Sweden
 ESEQ	KIRUNA/Kiruna sjukhus	Sweden
 ESES	LULE/Sunderby sjukhuset	Sweden
 ESET	TORSBY/Torsby sjukhus	Sweden
 ESEV	VISBY/Sjukhuset	Sweden
-ESEW	VÄSTERÅS/Västmanlands sjukhus	Sweden
+ESEW	Vï¿½STERï¿½S/Vï¿½stmanlands sjukhus	Sweden
 ESEX	Kriegers Flak A	Sweden
 ESEY	LYCKSELE/Sjukhuset	Sweden
 ESEZ	Kriegers Flak B	Sweden
@@ -5705,33 +5705,33 @@ ESGT	GOTEBORG/STALLBACKA	Sweden
 ESGU	UDDEVALLA/RORKARR	Sweden
 ESGV	VARBERG	Sweden
 ESGY	SAFFLE	Sweden
-ESHA	GÄLLIVARE/Gällivare sjukhus	Sweden
-ESHB	GÖTEBORG/Östra sjukhuset	Sweden
-ESHC	STOCKHOLM/Södersjukhuset	Sweden
+ESHA	Gï¿½LLIVARE/Gï¿½llivare sjukhus	Sweden
+ESHB	Gï¿½TEBORG/ï¿½stra sjukhuset	Sweden
+ESHC	STOCKHOLM/Sï¿½dersjukhuset	Sweden
 ESHD	STOCKHOLM/Danderyds sjukhus	Sweden
-ESHE	ESKILSTUNA/Mälarsjukhuset	Sweden
+ESHE	ESKILSTUNA/Mï¿½larsjukhuset	Sweden
 ESHG	STOCKHOLM/Gamla Stan	Sweden
-ESHJ	JÖNKÖPING/Ryhov sjukhus	Sweden
+ESHJ	Jï¿½NKï¿½PING/Ryhov sjukhus	Sweden
 ESHK	STOCKHOLM/Karolinska Universitetssjukhuset Solna	Sweden
 ESHL	STOCKHOLM/Huddinge sjukhus	Sweden
-ESHM	KUNGÄLV/Kungälvs sjukhus	Sweden
+ESHM	KUNGï¿½LV/Kungï¿½lvs sjukhus	Sweden
 ESHN	KARLSKRONA/Blekingesjukhuset	Sweden
-ESHO	SKÖVDE/Kärnsjukhuset	Sweden
-ESHQ	ÖREBRO/Universitetssjukhuset	Sweden
-ESHR	ÅKERSBERGA	Sweden
-ESHS	GÖTEBORG/Sahlgrenska sjukhuset	Sweden
+ESHO	SKï¿½VDE/Kï¿½rnsjukhuset	Sweden
+ESHQ	ï¿½REBRO/Universitetssjukhuset	Sweden
+ESHR	ï¿½KERSBERGA	Sweden
+ESHS	Gï¿½TEBORG/Sahlgrenska sjukhuset	Sweden
 ESHU	UPPSALA/Akademiska sjukhuset	Sweden
 ESHV	KARLSTAD/Centralsjukhuset	Sweden
 ESHX	HUDIKSVALL/Sjukhuset	Sweden
-ESHY	NORRTÄLJE/Sjukhuset	Sweden
+ESHY	NORRTï¿½LJE/Sjukhuset	Sweden
 ESHZ	UME/Universitetssjukhuset	Sweden
 ESIA	KARLSBORG	Sweden
 ESIB	SATENAS	Sweden
-ESJA	GÄVLE/Sjukhuset	Sweden
-ESJB	BOLLNÄS/Sjukhuset	Sweden
-ESJD	BÄCKEFORS/Dalslands sjukhus	Sweden
-ESJH	GÖVIKEN/Helikopterflygplats	Sweden
-ESJL	LINKÖPING/US Linköping helikopterflygplats	Sweden
+ESJA	Gï¿½VLE/Sjukhuset	Sweden
+ESJB	BOLLNï¿½S/Sjukhuset	Sweden
+ESJD	Bï¿½CKEFORS/Dalslands sjukhus	Sweden
+ESJH	Gï¿½VIKEN/Helikopterflygplats	Sweden
+ESJL	LINKï¿½PING/US Linkï¿½ping helikopterflygplats	Sweden
 ESJM	MORA/Mora lasarett	Sweden
 ESJS	SKELLEFTE/Skellefte Lasarett	Sweden
 ESKC	SUNDBRO	Sweden
@@ -9321,7 +9321,7 @@ LEAE	HEL DE VILLAELES	Spain
 LEAF	HEL DE ALCORISA FORESTAL	Spain
 LEAG	ALGECIRAS	Spain
 LEAH	ALMONTE/LOS ALCORES	Spain
-LEAJ	HEL BASE C.I. DE MORATA DE TAJUÑA	Spain
+LEAJ	HEL BASE C.I. DE MORATA DE TAJUï¿½A	Spain
 LEAK	AVIA/ALIAGUILLA	Spain
 LEAL	ALICANTE/ALICANTE-ELCHE MIGUEL HERNANDE	Spain
 LEAM	ALMERIA	Spain
@@ -9583,7 +9583,7 @@ LETV	HEL TIRVIA	Spain
 LETX	TOTANA	Spain
 LETY	TINAJEROS	Spain
 LETZ	VILLALBA DE LOS ALCORES/TOROZOS	Spain
-LEUA	HEL HOSPITAL UNIVERSITARIO A CORUÑA	Spain
+LEUA	HEL HOSPITAL UNIVERSITARIO A CORUï¿½A	Spain
 LEUC	CILLAMAYOR	Spain
 LEUD	HEL SANITARIO SUPERFICIE DEL HOSPITAL UNIVERSITARIO 12 DE OCTUBRE	Spain
 LEUE	HEL C.I. DE HUELMA	Spain
@@ -10483,7 +10483,7 @@ LOAG	KREMS/LANGENLOIS	Austria
 LOAH	Horn KH Heliport	Austria
 LOAI	Wr. Neustadt KH Heliport	Austria
 LOAK	Krems KH Heliport	Austria
-LOAL	Pöchlarn-Wörth Heliport	Austria
+LOAL	Pï¿½chlarn-Wï¿½rth Heliport	Austria
 LOAM	Wien/Meidling Heliport	Austria
 LOAN	WIENER NEUSTADT/OST	Austria
 LOAO	Oberpullendorf LKH Heliport	Austria
@@ -10495,7 +10495,7 @@ LOAT	Flugeinsatzstelle Wr. Neustadt Heliport	Austria
 LOAU	STOCKERAU	Austria
 LOAV	VOSLAU	Austria
 LOAW	OEAMTC/Wr. Neustadt Heliport	Austria
-LOAX	St. Pölten KH Heliport	Austria
+LOAX	St. Pï¿½lten KH Heliport	Austria
 LOAY	Kilb Heliport	Austria
 LOAZ	Zwettl KH Heliport	Austria
 LOBA	Wien AKH Heliport	Austria
@@ -10503,14 +10503,14 @@ LOBB	Klinik Floridsdorf KH	Austria
 LOBC	Landesklinikum Hainburg KH Heliport	Austria
 LOBD	SMZ Ost - Donauspital KH Heliport	Austria
 LOBF	OEAMTC/Zentrale Heliport	Austria
-LOBG	Gmünd Heliport	Austria
+LOBG	Gmï¿½nd Heliport	Austria
 LOBH	Hanuschkrankenhaus KH Heliport	Austria
-LOBI	Mödling KH Heliport	Austria
+LOBI	Mï¿½dling KH Heliport	Austria
 LOBK	OEAMTC/Krems Heliport	Austria
 LOBM	Mistelbach KH Heliport	Austria
 LOBN	Neunkirchen KH Heliport	Austria
 LOBO	Hollabrunn KH Heliport	Austria
-LOBR	Klinik Landstraße KH Heliport	Austria
+LOBR	Klinik Landstraï¿½e KH Heliport	Austria
 LOBS	Scheibbs KH Heliport	Austria
 LOBT	Tulln LKH Heliport	Austria
 LOBU	Traumazentrum Wien Meidling UKH Heliport	Austria
@@ -10519,19 +10519,19 @@ LODA	Leoben LKH Heliport	Austria
 LODB	Deutschlandsberg LKH Heliport	Austria
 LODC	OEAMTC/St. Michael Heliport	Austria
 LODF	Feldbach LKH Heliport	Austria
-LODG	Graz Süd-West, Standort Süd LKH Heliport	Austria
+LODG	Graz Sï¿½d-West, Standort Sï¿½d LKH Heliport	Austria
 LODH	Hartberg LKH Heliport	Austria
 LODK	Kalwang UKH Heliport	Austria
 LODL	Kirchberg an der Raab, "Business Center Leitner" Heliport	Austria
-LODM	Mürzzuschlag LKH Heliport	Austria
+LODM	Mï¿½rzzuschlag LKH Heliport	Austria
 LODN	Knittelfeld LKH Heliport	Austria
 LODO	OEAMTC/Oberwart Heliport	Austria
 LODS	Stolzalpe LKH Heliport	Austria
 LODV	LKH Weststeiermark Standort Voitsberg LKH Heliport	Austria
-LODW	LKH Südsteiermark, Standort Wagna LKH Heliport	Austria
+LODW	LKH Sï¿½dsteiermark, Standort Wagna LKH Heliport	Austria
 LOGA	Bad Radkersburg KH Heliport	Austria
 LOGB	Bruck an der Mur LKH Heliport	Austria
-LOGC	OEAMTC/Niederöblarn Heliport	Austria
+LOGC	OEAMTC/Niederï¿½blarn Heliport	Austria
 LOGD	Klinik Diakonissen Schladming KH Heliport	Austria
 LOGE	Weiz LKH Heliport	Austria
 LOGF	FURSTENFELD	Austria
@@ -10545,14 +10545,14 @@ LOGM	MARIAZELL	Austria
 LOGO	NIEDEROBLARN	Austria
 LOGP	PINKAFELD	Austria
 LOGR	Oberwart LKH Heliport	Austria
-LOGS	Fürstenfeld KH Heliport	Austria
+LOGS	Fï¿½rstenfeld KH Heliport	Austria
 LOGT	LEOBEN/TIMMERSDORF	Austria
 LOGU	Graz UKH Heliport	Austria
 LOGV	Vorau KH Heliport	Austria
 LOGW	WEIZ/UNTERFLADNITZ	Austria
 LOGX	Rottenmann LKH Heliport	Austria
 LOGZ	Graz Kinderklinik LKH Heliport	Austria
-LOIB	Kitzbühel - Hörlahof Heliport	Austria
+LOIB	Kitzbï¿½hel - Hï¿½rlahof Heliport	Austria
 LOIC	 Wucher St. Anton am Arlberg Heliport	Austria
 LOID	Kufstein KH Heliport	Austria
 LOIE	Reutte KH Heliport	Austria
@@ -10578,7 +10578,7 @@ LOIX	Bregenz LKH Heliport	Austria
 LOIY	Schruns "Sanatorium Dr. Schenk" KH Heliport	Austria
 LOIZ	Schwaz Bezirkskrankenhaus Heliport	Austria
 LOJB	Bludenz LKH Heliport	Austria
-LOJC	OEAMTC/Reith bei Kitzbühel Heliport	Austria
+LOJC	OEAMTC/Reith bei Kitzbï¿½hel Heliport	Austria
 LOJD	Dornbirn KH Heliport	Austria
 LOJE	Erpfendorf Kitz-Air Heliport	Austria
 LOJH	Hochgurgl Heliport	Austria
@@ -10591,11 +10591,11 @@ LOJP	Karres Heliport	Austria
 LOJR	Mittelberg Heliport	Austria
 LOJS	OEAMTC/Falbeson Heliport	Austria
 LOJT	OEAMTC/Tux, Madseit - Au Heliport	Austria
-LOJW	Wucher Zürs-Lech am Arlberg Heliport	Austria
+LOJW	Wucher Zï¿½rs-Lech am Arlberg Heliport	Austria
 LOKA	Klagenfurt LKH Bodenlandeplatz Heliport	Austria
 LOKB	Bad Kleinkirchheim Heliport	Austria
 LOKC	Ferlach-Glock Heliport	Austria
-LOKD	Villach-Föderlach  Heliport	Austria
+LOKD	Villach-Fï¿½derlach  Heliport	Austria
 LOKF	FELDKIRCHEN/OSSIACHER SEE	Austria
 LOKG	FERLACH/GLAINACH	Austria
 LOKH	FRIESACH/HIRT	Austria
@@ -10612,7 +10612,7 @@ LOKU	Klagenfurt UKH Heliport	Austria
 LOKW	WOLFSBERG	Austria
 LOKX	Diez-Lobning Heliport	Austria
 LOKZ	Zwatzhof Heliport	Austria
-LOLA	Kepler Universitätsklinikum Med Campus III KH Heliport	Austria
+LOLA	Kepler Universitï¿½tsklinikum Med Campus III KH Heliport	Austria
 LOLB	Linz UKH Heliport	Austria
 LOLC	SCHARNSTEIN	Austria
 LOLE	EFERDING	Austria
@@ -10620,7 +10620,7 @@ LOLF	FREISTADT	Austria
 LOLG	ST GEORGEN/YBBSFELD	Austria
 LOLH	HOFKIRCHEN	Austria
 LOLI	Salzkammergut-Klinikum Bad Ischl KH Heliport	Austria
-LOLJ	Kepler Universitätsklinikum Neuromed Campus KH Heliport	Austria
+LOLJ	Kepler Universitï¿½tsklinikum Neuromed Campus KH Heliport	Austria
 LOLK	RIED/KIRCHHEIM	Austria
 LOLM	MICHELDORF	Austria
 LOLO	LINZ OST	Austria
@@ -10628,7 +10628,7 @@ LOLR	Ried im Innkreis KH Heliport	Austria
 LOLS	SCHARDING-SUBEN	Austria
 LOLT	SEITENSTETTEN	Austria
 LOLU	GMUNDEN/GMUNDEN-LAAKIRCHEN	Austria
-LOLV	Salzkammergut-Klinikum Vöcklabruck KH Heliport	Austria
+LOLV	Salzkammergut-Klinikum Vï¿½cklabruck KH Heliport	Austria
 LOLW	WELS	Austria
 LOLY	OEAMTC/Ybbsitz Heliport	Austria
 LOMM	Matrei in Osttirol Heliport	Austria
@@ -10646,7 +10646,7 @@ LOPI	Grieskirchen KH Heliport	Austria
 LOPK	Kirchdorf LKH Heliport	Austria
 LOPL	Krankenhaus der Barmherzigen Schwestern Linz KH Heliport	Austria
 LOPR	Rohrbach LKH Heliport	Austria
-LOPS	Schärding LKG	Austria
+LOPS	Schï¿½rding LKG	Austria
 LOPT	Steyr LKH Heliport	Austria
 LOPW	Wels KH Heliport	Austria
 LOSH	Hinterglemm Heliport	Austria
@@ -10667,18 +10667,18 @@ LOWW	VIENNA/SCHWECHAT	Austria
 LOWZ	ZELL AM SEE	Austria
 LOXA	AIGEN	Austria
 LOXH	Hochfilzen Heliport	Austria
-LOXI	Schwaz Militär Heliport	Austria
+LOXI	Schwaz Militï¿½r Heliport	Austria
 LOXN	WIENER NEUSTADT/WEST	Austria
-LOXS	Schwarzenbergkaserne Militär Heliport	Austria
+LOXS	Schwarzenbergkaserne Militï¿½r Heliport	Austria
 LOXT	TULLN	Austria
 LOXZ	ZELTWEG	Austria
-LP81	ANGRA DO HEROÍSMO - SRPCBA	Portugal
-LP83	POLÍCIA JUDICIÁRIA HQ (HLP)	Portugal
+LP81	ANGRA DO HEROï¿½SMO - SRPCBA	Portugal
+LP83	POLï¿½CIA JUDICIï¿½RIA HQ (HLP)	Portugal
 LPAB	ABRANTES HOSP	Portugal
 LPAF	ALFRAGIDE	Portugal
 LPAG	ALBERGARIA-A-VELHA	Portugal
 LPAL	ALCACER DO SAL/ALCOCHETE	Portugal
-LPAN	PONTO DE APOIO NAVAL DE PORTIMÃO	Portugal
+LPAN	PONTO DE APOIO NAVAL DE PORTIMï¿½O	Portugal
 LPAR	ALVERCA	Portugal
 LPAS	AMADORA HOSP	Portugal
 LPAV	AVEIRO	Portugal
@@ -10688,20 +10688,20 @@ LPBG	BRAGANCA	Portugal
 LPBH	BRAGA HOSP	Portugal
 LPBJ	BEJA/BEJA AB	Portugal
 LPBR	BRAGA	Portugal
-LPCA	LISBOA COMANDO AÉREO	Portugal
+LPCA	LISBOA COMANDO Aï¿½REO	Portugal
 LPCB	CASTELO BRANCO	Portugal
 LPCC	FUNCHAL HOSP	Portugal
-LPCD	SANTA COMBA DÃO	Portugal
+LPCD	SANTA COMBA Dï¿½O	Portugal
 LPCH	CHAVES	Portugal
 LPCI	COIMBRA HOSP. UNIV.	Portugal
 LPCL	COVILHA HOSP	Portugal
 LPCO	COIMBRA	Portugal
 LPCR	CORVO	Portugal
 LPCS	CASCAIS	Portugal
-LPCV	COIMBRA HOSP. COVÕES	Portugal
+LPCV	COIMBRA HOSP. COVï¿½ES	Portugal
 LPDA	MASSARELOS	Portugal
-LPEM	LISBOA ESTADO MAIOR DA FORÇA AÉREA (EMFA)	Portugal
-LPER	ÉVORA HOSP	Portugal
+LPEM	LISBOA ESTADO MAIOR DA FORï¿½A Aï¿½REA (EMFA)	Portugal
+LPER	ï¿½VORA HOSP	Portugal
 LPEV	EVORA	Portugal
 LPFA	FERREIRA DO ALENTEJO	Portugal
 LPFC	FIGUEIRA DOS CAVALEIROS	Portugal
@@ -10715,10 +10715,10 @@ LPGO	ALMADA HOSP	Portugal
 LPGR	GRACIOSA	Portugal
 LPHB	HERDADE DA BRAVA	Portugal
 LPHC	CASCAIS HOSP	Portugal
-LPHO	LISBOA FORÇAS ARMADAS HOSPITAL (HFAR)	Portugal
+LPHO	LISBOA FORï¿½AS ARMADAS HOSPITAL (HFAR)	Portugal
 LPHR	HORTA	Portugal
 LPIN	ESPINHO	Portugal
-LPJB	ALGÉS	Portugal
+LPJB	ALGï¿½S	Portugal
 LPJF	LEIRIA/JOSE FERRINHO	Portugal
 LPLA	LAJES/LAJES AB	Portugal
 LPLE	LEIRIA HOSP	Portugal
@@ -10736,7 +10736,7 @@ LPMT	MONTIJO/MONTIJO AB	Portugal
 LPMU	MOGADOURO	Portugal
 LPMZ	PORTO MONIZ	Portugal
 LPNV	TORRES NOVAS HOSP LPNV	Portugal
-LPOA	CENTRO DE OPERAÇÕES AÉREAS, PONTA DELGADA	Portugal
+LPOA	CENTRO DE OPERAï¿½ï¿½ES Aï¿½REAS, PONTA DELGADA	Portugal
 LPOV	OVAR	Portugal
 LPPA	PENAFIEL HOSP.	Portugal
 LPPB	PAREDES - BALTAR	Portugal
@@ -10761,9 +10761,9 @@ LPSO	PONTE DE SOR	Portugal
 LPSR	SANTAREM/COSME PEDROGAO	Portugal
 LPSS	SANTA MARIA DA FEIRA HOSP	Portugal
 LPST	SINTRA/SINTRA AB	Portugal
-LPSX	INSTALAÇÕES NAVAIS DA AZINHEIRA (INAZ), SEIXAL	Portugal
+LPSX	INSTALAï¿½ï¿½ES NAVAIS DA AZINHEIRA (INAZ), SEIXAL	Portugal
 LPTH	TOMAR HOSP	Portugal
-LPTM	BRAGANÇA HOSP	Portugal
+LPTM	BRAGANï¿½A HOSP	Portugal
 LPTN	TANCOS	Portugal
 LPVL	VILAR DE LUZ/MAIA	Portugal
 LPVR	VILA REAL	Portugal
@@ -10918,7 +10918,7 @@ LSXS	Schindellegi	Switzerland
 LSXT	Trogen	Switzerland
 LSXU	Untervaz	Switzerland
 LSXV	San Vittore	Switzerland
-LSXW	Würenlingen	Switzerland
+LSXW	Wï¿½renlingen	Switzerland
 LSZA	LUGANO	Switzerland
 LSZB	BERN/BELP	Switzerland
 LSZC	BUOCHS	Switzerland
@@ -16852,24 +16852,24 @@ ZZAL	ALLIKU	Estonia
 ZZAT	ASTE	Estonia
 ZZAV	AVASTE	Estonia
 ZZHU	HAAPSALU/KILTSI	Estonia
-ZZJG	JÄGALA	Estonia
+ZZJG	Jï¿½GALA	Estonia
 ZZKG	KOGULA	Estonia
 ZZKI	KARKSI	Estonia
-ZZKJ	KEILA-JOA/TÜRISALU	Estonia
-ZZKK	KUREKÜLA	Estonia
-ZZKM	KASEPÄÄ MAANTEE	Estonia
-ZZNS	NÄSSUMA	Estonia
-ZZPK	VÄIKE-PAKRI	Estonia
+ZZKJ	KEILA-JOA/Tï¿½RISALU	Estonia
+ZZKK	KUREKï¿½LA	Estonia
+ZZKM	KASEPï¿½ï¿½ MAANTEE	Estonia
+ZZNS	Nï¿½SSUMA	Estonia
+ZZPK	Vï¿½IKE-PAKRI	Estonia
 ZZPM	PIIBE MAANTEE	Estonia
 ZZPP	PAPISSAARE	Estonia
 ZZPR	PIIRISSAARE	Estonia
-ZZRB	RÄÄBISE	Estonia
+ZZRB	Rï¿½ï¿½BISE	Estonia
 ZZRT	RUTJA	Estonia
 ZZSL	SUISLEPA	Estonia
 ZZSN	SINALEPA	Estonia
 ZZTJ	TONJA	Estonia
 ZZTR	TARTU/RAADI	Estonia
-ZZVH	VÕHMA	Estonia
+ZZVH	Vï¿½HMA	Estonia
 ZZVL	VALGA	Estonia
 ZZVR	VIRTSU	Estonia
 ZZVT	VATLA	Estonia
@@ -16909,7 +16909,7 @@ ZBEN	EJINAQI/TAOLAI	China
 ZBER	ERENHOT/SAIWUSU	China
 ZBES	ARXAN/YIRSHI	China
 ZBHD	HANDAN	China
-ZBHH	HOHHOT/BAITA	China
+ZBHH	HOHHOT/SHENGLE	China
 ZBHZ	HOLINGOL/HUOLINHE	China
 ZBLA	HULUNBUIR/HAILAR	China
 ZBLF	LINFEN/YAODU	China
