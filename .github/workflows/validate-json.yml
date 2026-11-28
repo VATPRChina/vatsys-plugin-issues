@@ -1,0 +1,41 @@
+name: Validate JSON
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-json:
+    name: Validate JSON syntax
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check all JSON files
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import subprocess
+          from pathlib import Path
+
+          def reject_constant(value):
+              raise ValueError(f"{value} is not a valid JSON value")
+
+          paths = subprocess.check_output(["git", "ls-files", "-z"]).split(b"\0")
+          failed = False
+          for name in paths:
+              if not name.lower().endswith(b".json"):
+                  continue
+              path = Path(os.fsdecode(name))
+              try:
+                  json.loads(path.read_text(encoding="utf-8"), parse_constant=reject_constant)
+              except (OSError, ValueError, RecursionError) as error:
+                  print(f"{str(path)!r}: {error}")
+                  failed = True
+
+          raise SystemExit(int(failed))
+          PY
