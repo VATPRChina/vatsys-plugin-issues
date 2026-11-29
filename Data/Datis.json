@@ -125,33 +125,33 @@
       ]
     },
     "ZBHH": {
-      "nameCn": "呼和浩特白塔国际机场",
+      "nameCn": "呼和浩特盛乐国际机场",
       "presets": [
         {
-          "name": "08",
+          "name": "East",
           "depRwy": "08",
-          "ldgRwy": "08",
+          "ldgRwy": "07",
           "exp": "ILSDME",
           "oprInfo": "",
           "oprInfo_Cn": "",
           "transAlt": "3000",
           "transLevel": "3600",
           "transHeight": "",
-          "notam": "",
-          "notam_Cn": ""
+          "notam": "SEGREGATED OPERATION",
+          "notam_Cn": "使用隔离运行"
         },
         {
-          "name": "26",
+          "name": "West",
           "depRwy": "26",
-          "ldgRwy": "26",
+          "ldgRwy": "25",
           "exp": "ILSDME",
           "oprInfo": "",
           "oprInfo_Cn": "",
           "transAlt": "3000",
           "transLevel": "3600",
           "transHeight": "",
-          "notam": "",
-          "notam_Cn": ""
+          "notam": "SEGREGATED OPERATION",
+          "notam_Cn": "使用隔离运行"
         }
       ]
     },
