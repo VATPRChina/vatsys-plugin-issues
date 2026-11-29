@@ -37,9 +37,9 @@
 ;World Database
 ;VATSIM People's Republic of China use ONLY
 ;For Simulation use ONLY
-;AIRAC 2611 (29/OCT/2026 - 26/NOV/2026) - Ver 1.4
+;AIRAC 2612 (26/NOV/2026 - 24/DEC/2026) - Ver 1.1
 ;-------------------------------------
-;Generate at 2026-11-01 T 09:31:15 GMT
+;Generate at 2026-11-29 T 10:33:20 GMT
 ;-------------------------------------
 AAB	ABELAG AVIATION	ABG	BELGIUM
 AAC	ARMY AIR CORPS	ARMYAIR	UNITED KINGDOM
